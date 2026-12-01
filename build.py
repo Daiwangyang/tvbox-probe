@@ -266,11 +266,35 @@ def main() -> None:
     # 无损云 / 弹幕仓 这两个虽然也是直连,但走的是我们自己的 worker,
     # 桌面端能认,所以一并留。spider 字段(伪装成 .jpg 的 jar)必须去掉,
     # 否则客户端会去下载一个它根本加载不了的东西。
+    #
+    # 两条硬性约束来自 iDuanJu 桌面版的 maccms_tvbox.rs:
+    #   1) 只收 type == 1,我们原来是 type 0,会被逐个跳过
+    #   2) 只收 https,http 的站直接丢弃
+    lite_sites = []
+    for s in doc["sites"]:
+        if str(s.get("api", "")).startswith("csp_"):
+            continue
+        t = dict(s)
+        t["type"] = 1
+        if t.get("api", "").startswith("http://"):
+            t["api"] = "https://" + t["api"][len("http://"):]
+        lite_sites.append(t)
+
+    # 它只取 lives 的前 3 条,按桌面端最实用的顺序重排(桌面上 IPv6 不一定有)
+    lite_order = ["IPv4", "抖音", "国际体育"]
+
+    def _lite_rank(item):
+        name = item.get("name", "")
+        for i, k in enumerate(lite_order):
+            if k in name:
+                return i
+        return 99
+
     lite = {
-        "sites": [s for s in doc["sites"] if not str(s.get("api", "")).startswith("csp_")],
+        "sites": lite_sites,
         "parses": doc["parses"],
         "flags": doc["flags"],
-        "lives": doc["lives"],
+        "lives": sorted(doc["lives"], key=_lite_rank)[:3],
     }
     LITE.write_text(json.dumps(lite, ensure_ascii=False, indent=1), encoding="utf-8")
 
