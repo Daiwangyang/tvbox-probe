@@ -24,6 +24,9 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 ROOT = Path(__file__).resolve().parent
 RANK = ROOT / "rank.json"
 MY = ROOT / "my.json"
+# 桌面端精简版:i短剧/TVBox Desktop 这类客户端没有 JAR 运行环境,
+# 只认直连采集站。单独出一份,免得把它们撑不住的 spider 站也塞进去。
+LITE = ROOT / "desktop.json"
 STATE = ROOT / "build_state.json"   # 每轮实测的沉淀,用于容错
 
 # 品牌白名单:host 关键字 -> (emoji, 展示名)
@@ -259,6 +262,17 @@ def main() -> None:
     if prev.get("spider"):
         doc["spider"] = prev["spider"]
     MY.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # 无损云 / 弹幕仓 这两个虽然也是直连,但走的是我们自己的 worker,
+    # 桌面端能认,所以一并留。spider 字段(伪装成 .jpg 的 jar)必须去掉,
+    # 否则客户端会去下载一个它根本加载不了的东西。
+    lite = {
+        "sites": [s for s in doc["sites"] if not str(s.get("api", "")).startswith("csp_")],
+        "parses": doc["parses"],
+        "flags": doc["flags"],
+        "lives": doc["lives"],
+    }
+    LITE.write_text(json.dumps(lite, ensure_ascii=False, indent=1), encoding="utf-8")
 
     tot = sum(p["total"] for p in best.values())
     stale = sum(1 for p in best.values() if p["stale"])
