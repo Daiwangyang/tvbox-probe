@@ -67,6 +67,16 @@ FAKE_SEARCH_RATIO = 0.9  # 搜索结果数 ≥ 片库总量 90% 视为"忽略关
 DROP_AFTER = 3           # 连续几轮测不到才真正摘掉这个站
 STALE_PENALTY = 5000     # 本轮没测到的站,排序时压到后面
 
+# 线路修正中转:host -> (worker 地址, 固定 siteKey)
+# 非凡的默认线路给的是 /share/<hash>(HTML 播放页),libmpv 这类只认直链的
+# 播放器直接报 "Failed to recognize file format"。实测首页 20/20 部都这样,
+# 所以统一走 worker 把直链线路排到前面。key 固定,免得中转地址变了丢观看记录。
+PROXY: dict[str, tuple[str, str]] = {
+    "ffzy5.tv": ("https://cf.ddngo.space/ffzy", "s_ffzy"),
+    "cj.ffzyapi.com": ("https://cf.ddngo.space/ffzy", "s_ffzy"),
+}
+WORKER_HOST = "cf.ddngo.space"
+
 # 手工维护站点:用实测 ms 参与排序
 FIXED = [
     {
@@ -167,8 +177,12 @@ def main() -> None:
     rows = json.loads(RANK.read_text(encoding="utf-8")) if RANK.exists() else []
     prev = json.loads(MY.read_text(encoding="utf-8")) if MY.exists() else {}
     olds = {s.get("key"): s for s in prev.get("sites", [])}
+    # 中转站(77/无损云/非凡)共用 cf.ddngo.space 这一台主机,
+    # 混进 host->key 映射会互相覆盖,所以这里只收真实采集站的域名
     old_host = {host(s.get("api", "")): s.get("key")
-                for s in prev.get("sites", []) if str(s.get("api", "")).startswith("http")}
+                for s in prev.get("sites", [])
+                if str(s.get("api", "")).startswith("http")
+                and host(s.get("api", "")) != WORKER_HOST}
 
     # 每轮结果沉淀成状态:某站这轮没测通就先按上轮数据保留,
     # 连续 DROP_AFTER 轮都不通才摘掉。否则一次网络抖动就能把配置掏空。
@@ -226,11 +240,14 @@ def main() -> None:
     for name, p in best.items():
         searchable = 0 if p["fake"] else 1
         mark = "~" if p["stale"] else ""      # ~ = 本轮没测到,数字是上轮的
+        h = host(p["api"])
+        proxy = PROXY.get(h)
         direct.append({
-            "key": old_host.get(host(p["api"])) or key_of(p["api"]),
+            "key": (proxy[1] if proxy
+                    else (old_host.get(h) or key_of(p["api"]))),
             "name": f"{p['emoji']}{name}({wan(p['total'])})·{p['ms']}ms{mark}",
             "type": 0,
-            "api": p["api"],
+            "api": proxy[0] if proxy else p["api"],
             # 搜索时忽略关键词的站不放进搜索,免得结果里全是无关片
             "searchable": searchable,
             "quickSearch": searchable,

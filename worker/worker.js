@@ -1068,6 +1068,61 @@ function handleCctv() {
   });
 }
 
+// ===================== 非凡(ffzy)线路修正 =====================
+// 非凡的默认线路给的是 https://xxx/share/<hash> —— 那是个 HTML 播放页,
+// m3u8 藏在页面里的 const url = "..." 中。TVBox 有嗅探能兜住,
+// 但 libmpv / ijk 这类只认直链的播放器会直接报
+// "Failed to recognize file format"(2026-12-01 实测首页 20/20 部都是这样)。
+// 同一条片子通常还有一条 ffm3u8 直链线路,内容一样,把它的顺序提到最前就行。
+const FFZY = "https://ffzy5.tv/api.php/provide/vod/";
+
+function ffzyFix(doc) {
+  const list = doc && doc.list;
+  if (!Array.isArray(list)) return doc;
+  for (const v of list) {
+    const from = String(v.vod_play_from || "").split("$$$");
+    const urls = String(v.vod_play_url || "").split("$$$");
+    if (from.length < 2 || from.length !== urls.length) continue;
+    // 0 = 能直连(非 share 页),排在前面;同分保持原顺序
+    const bad = function (i) {
+      const first = (urls[i].split("#")[0] || "");
+      return first.indexOf("/share/") >= 0 ? 1 : 0;
+    };
+    const idx = from.map((_, i) => i).sort((a, b) => bad(a) - bad(b) || a - b);
+    if (idx.every((v2, i) => v2 === i)) continue;
+    v.vod_play_from = idx.map((i) => from[i]).join("$$$");
+    v.vod_play_url = idx.map((i) => urls[i]).join("$$$");
+    const note = String(v.vod_play_note || "").split("$$$");
+    if (note.length === from.length) {
+      v.vod_play_note = idx.map((i) => note[i]).join("$$$");
+    }
+  }
+  return doc;
+}
+
+async function handleFfzy(url) {
+  const up = FFZY + "?" + url.searchParams.toString();
+  const r = await getText(up, "https://ffzy5.tv/", 12000);
+  const head = Object.assign({}, CORS, {
+    "Content-Type": "application/json; charset=utf-8",
+  });
+  if (r.status !== 200 || !r.text) {
+    return new Response(
+      JSON.stringify({ code: 0, msg: "upstream", page: 1, pagecount: 0,
+                       limit: 0, total: 0, list: [], class: [] }),
+      { status: 200, headers: Object.assign(head, { "Cache-Control": "no-store" }) });
+  }
+  let body = r.text;
+  // 出过错就原样返回,不让中转层变成新的故障点
+  try {
+    body = JSON.stringify(ffzyFix(JSON.parse(body)));
+  } catch (e) { /* 非 JSON 就透传 */ }
+  return new Response(body, {
+    status: 200,
+    headers: Object.assign(head, { "Cache-Control": "public, max-age=60" }),
+  });
+}
+
 // ===================== 主入口 =====================
 
 export default {
@@ -1085,6 +1140,9 @@ export default {
 
     // 无损云适配层,同样免 sig(api 地址要写进公开的 my.json)
     if (path === "/wsy") return handleWsy(url);
+
+    // 非凡线路修正层(把 share 分享页线路挪到后面)
+    if (path === "/ffzy") return handleFfzy(url);
 
     // Y5影院适配层:api 地址要写进 my.json,所以同样免 sig
     if (path === "/y5") return handleY5(url);

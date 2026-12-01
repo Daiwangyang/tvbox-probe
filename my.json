@@ -1,19 +1,19 @@
 {
  "sites": [
   {
-   "key": "s_7d7654e3d9",
-   "name": "🎯猫眼(3.5万)·218ms",
+   "key": "s_ffzy",
+   "name": "🍀非凡(9.9万)·319ms",
    "type": 0,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+   "api": "https://cf.ddngo.space/ffzy",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "s_36df07a7f4",
-   "name": "🍀非凡(9.9万)·301ms",
+   "key": "s_7d7654e3d9",
+   "name": "🎯猫眼(3.5万)·352ms",
    "type": 0,
-   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "api": "https://api.maoyanapi.top/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -28,30 +28,12 @@
    "filter": 1
   },
   {
-   "key": "s_c7c02a0452",
-   "name": "🐂红牛(12万)·504ms",
-   "type": 0,
-   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "s_297afcf867",
-   "name": "📦最大(13万)·506ms",
+   "name": "📦最大(13万)·500ms",
    "type": 0,
    "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "searchable": 0,
    "quickSearch": 0,
-   "filter": 1
-  },
-  {
-   "key": "s_05b7f2c7da",
-   "name": "🦚360(7.6万)·524ms",
-   "type": 0,
-   "api": "https://360zyzz.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
    "filter": 1
   },
   {
@@ -64,8 +46,26 @@
    "filter": 1
   },
   {
+   "key": "s_c7c02a0452",
+   "name": "🐂红牛(12万)·647ms",
+   "type": 0,
+   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_e1e4e73af0",
+   "name": "🦚360(7.6万)·683ms",
+   "type": 0,
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_1b411b52e2",
-   "name": "🌊无尽(13万)·591ms",
+   "name": "🌊无尽(13万)·719ms",
    "type": 0,
    "api": "https://api.wujinapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -74,9 +74,18 @@
   },
   {
    "key": "s_1dc3ecbe6d",
-   "name": "🐳巨量(36万)·707ms",
+   "name": "🐳巨量(36万)·723ms",
    "type": 0,
    "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_c3389de107",
+   "name": "🎏百度云(5万)·777ms",
+   "type": 0,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -86,15 +95,6 @@
    "name": "🐰玉兔(23万)·792ms",
    "type": 0,
    "api": "https://apiyutu.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_c3389de107",
-   "name": "🎏百度云(5万)·820ms",
-   "type": 0,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -110,7 +110,7 @@
   },
   {
    "key": "s_42d31afe54",
-   "name": "📺爱奇艺(7.2万)·925ms",
+   "name": "📺爱奇艺(7.2万)·884ms",
    "type": 0,
    "api": "https://iqiyizyapi.com/api.php/provide/vod/",
    "searchable": 1,
