@@ -59,6 +59,26 @@ FIXED_SITES = [
     },
 ]
 
+# 默认线路是 /share/<hash> 分享页(HTML)的采集站:播放器(libmpv/ijk)只认直链,
+# 会直接报 "Failed to recognize file format"。统一改走 worker 的线路修正中转,
+# 由它把直链线路排到 play_from 最前。实测非凡、电影天堂首页 20/20 部都是这样。
+LINE_FIX = {
+    "api.dyttcj.com": "https://cf.ddngo.space/dytt",
+    "ffzy5.tv": "https://cf.ddngo.space/ffzy",
+    "ffzy.tv": "https://cf.ddngo.space/ffzy",
+    "ffzy1.tv": "https://cf.ddngo.space/ffzy",
+    "cj.ffzyapi.com": "https://cf.ddngo.space/ffzy",
+}
+
+
+def line_fix(api: str) -> str:
+    p = urllib.parse.urlsplit(api)
+    host = (p.hostname or "").lower().removeprefix("www.")
+    tgt = LINE_FIX.get(host)
+    if not tgt or "xml" in p.path:
+        return api
+    return tgt
+
 
 def label(r: dict) -> str:
     """站点名后面带上本轮实测延迟,方便选源时一眼看出谁快。
@@ -457,6 +477,9 @@ def main() -> int:
         quota[k] = max(quota.get(k, 0), v + 1)
 
     alive.sort(key=lambda x: (x["ms"] < 0, x["ms"]))
+    # share 分享页线路的站改走中转(在多线路重排),key 随之变化,观看记录会重置一次
+    for r in alive:
+        r["api"] = line_fix(r["api"])
     # 同一 host+path 的 http/https 是同一个站,只留最快的那条
     dedup: dict[str, dict] = {}
     for r in alive:
