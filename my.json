@@ -2,7 +2,7 @@
  "sites": [
   {
    "key": "s_86eb60a6ce",
-   "name": "🎀极速┃采集 43ms",
+   "name": "🎀极速┃采集 52ms",
    "type": 1,
    "api": "https://jszyapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -11,7 +11,7 @@
   },
   {
    "key": "s_b6d1253152",
-   "name": "🦊火狐采集 51ms",
+   "name": "🦊火狐采集 53ms",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -19,27 +19,18 @@
    "filter": 1
   },
   {
-   "key": "s_3cd3fe9036",
-   "name": "api.guangsuapi.com 143ms",
-   "type": 0,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_d8d52255b1",
-   "name": "🔰金鹰┃影视 154ms",
-   "type": 0,
-   "api": "https://jyzyapi.com/provide/vod/",
+   "key": "s_a68aee69fe",
+   "name": "🎶明星┃MV 149ms",
+   "type": 1,
+   "api": "https://mv.wogg.link/mv/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
    "key": "s_9155ab1bb4",
-   "name": "🥗┃非凡┃资源 165ms",
-   "type": 1,
+   "name": "影视 • 非凡[直连] 153ms",
+   "type": 0,
    "api": "https://cf.ddngo.space/ffzy",
    "searchable": 1,
    "quickSearch": 1,
@@ -47,7 +38,7 @@
   },
   {
    "key": "s_7773f447e2",
-   "name": "🐂红牛┃采集 167ms",
+   "name": "🐂红牛┃采集 170ms",
    "type": 0,
    "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1,
@@ -55,8 +46,17 @@
    "filter": 1
   },
   {
+   "key": "s_d8d52255b1",
+   "name": "🔰金鹰┃影视 182ms",
+   "type": 0,
+   "api": "https://jyzyapi.com/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_455f477a4e",
-   "name": "ikunzyapi.com 169ms",
+   "name": "ikunzyapi.com 198ms",
    "type": 0,
    "api": "https://ikunzyapi.com/api.php/provide/vod",
    "searchable": 1,
@@ -64,8 +64,26 @@
    "filter": 1
   },
   {
+   "key": "s_3cd3fe9036",
+   "name": "api.guangsuapi.com 208ms",
+   "type": 0,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_2e5b1dffbd",
+   "name": "🐯虎牙采集 212ms",
+   "type": 0,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_967aedbab0",
-   "name": "🥣爱坤┃影视 198ms",
+   "name": "🥣爱坤┃影视 232ms",
    "type": 1,
    "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
    "searchable": 1,
@@ -73,26 +91,8 @@
    "filter": 1
   },
   {
-   "key": "s_e48ca0359d",
-   "name": "zuida.xyz 232ms",
-   "type": 0,
-   "api": "https://zuida.xyz/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_459dfdcfb4",
-   "name": "caiji.moduapi.cc 279ms",
-   "type": 0,
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "s_f93b6d4dd2",
-   "name": "影视 • 电影天堂 283ms",
+   "name": "影视 • 电影天堂 279ms",
    "type": 0,
    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
    "searchable": 1,
@@ -100,28 +100,10 @@
    "filter": 1
   },
   {
-   "key": "s_03d772ba40",
-   "name": "💓‍观影┃4K💓‍",
+   "key": "s_cc845e74e8",
+   "name": "🐮配置┃中心🐮",
    "type": 3,
-   "api": "csp_AiNewGuanYingGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_60140853c0",
-   "name": "💥咕噜┃秒播💥",
-   "type": 3,
-   "api": "csp_WexAiGuLuGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_49cc0123d8",
-   "name": "💥独播┃秒播💥",
-   "type": 3,
-   "api": "csp_WexAiDuBoKuGuard",
+   "api": "csp_PanConfigGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -280,28 +262,10 @@
    "filter": 1
   },
   {
-   "key": "s_50f8c99658",
-   "name": "💓‍七味┃4K💓‍",
+   "key": "s_53f7b547c4",
+   "name": "💓花卷┃4K💓‍",
    "type": 3,
-   "api": "csp_AiQwMkvGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_81385a3711",
-   "name": "💓木偶┃4K💓",
-   "type": 3,
-   "api": "csp_AiNewMuOuGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_bbcc1459fd",
-   "name": "🐮【免费分享】🐮",
-   "type": 3,
-   "api": "csp_NewDouBanGuard",
+   "api": "csp_AiNewHuaJuanGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -316,6 +280,42 @@
    "filter": 1
   },
   {
+   "key": "s_9df1e63d58",
+   "name": "💓‍玩偶┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiNewWoggGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_6867e1f466",
+   "name": "🐮我的┃网盘🐮",
+   "type": 3,
+   "api": "csp_MyPanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_bbcc1459fd",
+   "name": "🐮【免费分享】🐮",
+   "type": 3,
+   "api": "csp_NewDouBanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_50f8c99658",
+   "name": "💓‍七味┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiQwMkvGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_64ec33e0be",
    "name": "💓虎斑┃4K💓",
    "type": 3,
@@ -325,19 +325,19 @@
    "filter": 1
   },
   {
-   "key": "s_e7af490ab8",
-   "name": "💓快影┃4K💓",
+   "key": "s_03d772ba40",
+   "name": "💓‍观影┃4K💓‍",
    "type": 3,
-   "api": "csp_AiNewKuaiYingGuard",
+   "api": "csp_AiNewGuanYingGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "s_9ce1117ce8",
-   "name": "💓多多┃4K💓",
+   "key": "s_81385a3711",
+   "name": "💓木偶┃4K💓",
    "type": 3,
-   "api": "csp_AiNewDuoDuoGuard",
+   "api": "csp_AiNewMuOuGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -523,15 +523,6 @@
    "filter": 1
   },
   {
-   "key": "s_a1a73b4ca9",
-   "name": "💓蜡笔┃4K💓",
-   "type": 3,
-   "api": "csp_AiNewLaBiGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "s_06618d4a00",
    "name": "💓剧透┃4K💓",
    "type": 3,
@@ -541,10 +532,10 @@
    "filter": 1
   },
   {
-   "key": "s_ac2517d1f3",
-   "name": "💓盘迷┃4K💓",
+   "key": "s_e7af490ab8",
+   "name": "💓快影┃4K💓",
    "type": 3,
-   "api": "csp_AiPan1MeGuard",
+   "api": "csp_AiNewKuaiYingGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -568,10 +559,10 @@
    "filter": 1
   },
   {
-   "key": "s_c3b102569b",
-   "name": "💓‍蜗牛┃4K💓‍",
+   "key": "s_ac2517d1f3",
+   "name": "💓盘迷┃4K💓",
    "type": 3,
-   "api": "csp_AiNewWoNiu4KGuard",
+   "api": "csp_AiPan1MeGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -793,10 +784,19 @@
    "filter": 1
   },
   {
-   "key": "s_716aaf8e1b",
-   "name": "💥瓜子┃秒播💥",
+   "key": "s_e25c1f1295",
+   "name": "推送",
    "type": 3,
-   "api": "csp_WexAiGuaZiGuard",
+   "api": "csp_PushGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_49cc0123d8",
+   "name": "💥独播┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiDuBoKuGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -811,6 +811,42 @@
    "filter": 1
   },
   {
+   "key": "s_716aaf8e1b",
+   "name": "💥瓜子┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiGuaZiGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_60140853c0",
+   "name": "💥咕噜┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiGuLuGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_a1a73b4ca9",
+   "name": "💓蜡笔┃4K💓",
+   "type": 3,
+   "api": "csp_AiNewLaBiGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_9ce1117ce8",
+   "name": "💓多多┃4K💓",
+   "type": 3,
+   "api": "csp_AiNewDuoDuoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_2f9480f15f",
    "name": "💓逸动┃4K💓",
    "type": 3,
@@ -820,71 +856,35 @@
    "filter": 1
   },
   {
-   "key": "s_9df1e63d58",
-   "name": "💓‍玩偶┃4K💓‍",
+   "key": "s_c3b102569b",
+   "name": "💓‍蜗牛┃4K💓‍",
    "type": 3,
-   "api": "csp_AiNewWoggGuard",
+   "api": "csp_AiNewWoNiu4KGuard",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "s_6867e1f466",
-   "name": "🐮我的┃网盘🐮",
-   "type": 3,
-   "api": "csp_MyPanGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_cc845e74e8",
-   "name": "🐮配置┃中心🐮",
-   "type": 3,
-   "api": "csp_PanConfigGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_53f7b547c4",
-   "name": "💓花卷┃4K💓‍",
-   "type": 3,
-   "api": "csp_AiNewHuaJuanGuard",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_2e5b1dffbd",
-   "name": "🐯虎牙采集 314ms",
+   "key": "s_e48ca0359d",
+   "name": "zuida.xyz 301ms",
    "type": 0,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "api": "https://zuida.xyz/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "s_08291d2be0",
-   "name": "bfzyapi.com 340ms",
+   "key": "s_459dfdcfb4",
+   "name": "caiji.moduapi.cc 347ms",
    "type": 0,
-   "api": "https://bfzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "s_816a878e1e",
-   "name": "🕹️淘片┃采集 364ms",
-   "type": 0,
-   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
    "key": "s_6bada2c4f6",
-   "name": "🍀┃天堂┃资源 371ms",
+   "name": "🍀┃天堂┃资源 357ms",
    "type": 1,
    "api": "https://cf.ddngo.space/dytt",
    "searchable": 1,
@@ -893,7 +893,7 @@
   },
   {
    "key": "s_5e623fde55",
-   "name": "影视 • 建安 391ms",
+   "name": "影视 • 建安 386ms",
    "type": 0,
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
    "searchable": 1,
@@ -902,7 +902,7 @@
   },
   {
    "key": "s_e1fb7e3f23",
-   "name": "🦚360┃采集 417ms",
+   "name": "🦚360┃采集 414ms",
    "type": 1,
    "api": "https://360zy.com/api.php/provide/vod?",
    "searchable": 1,
@@ -911,7 +911,7 @@
   },
   {
    "key": "s_0e4430721d",
-   "name": "🍎高清┃2K 468ms",
+   "name": "🍎高清┃2K 434ms",
    "type": 1,
    "api": "https://api.1080zyku.com/inc/apijson.php",
    "searchable": 1,
@@ -919,8 +919,26 @@
    "filter": 1
   },
   {
+   "key": "s_816a878e1e",
+   "name": "🕹️淘片┃采集 458ms",
+   "type": 0,
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_08291d2be0",
+   "name": "🦔暴風┃采集 485ms",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_8170f84882",
-   "name": "🥑┃量子┃资源 526ms",
+   "name": "🥑┃量子┃资源 508ms",
    "type": 0,
    "api": "https://lzizy1.com/api.php/provide/vod/",
    "searchable": 1,
@@ -929,7 +947,7 @@
   },
   {
    "key": "s_112d3b0aee",
-   "name": "🌪️暴风影音 527ms",
+   "name": "🌪️暴风影音 587ms",
    "type": 0,
    "api": "https://app.bfzyapi.com/api.php/provide/vod/",
    "searchable": 1,
@@ -937,8 +955,17 @@
    "filter": 1
   },
   {
+   "key": "s_3578ec3aba",
+   "name": "cj.lziapi.com 680ms",
+   "type": 0,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "s_b9f3aa6a8d",
-   "name": "🦚量子┃采集 837ms",
+   "name": "🦚量子┃采集 796ms",
    "type": 0,
    "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
@@ -946,17 +973,17 @@
    "filter": 1
   },
   {
-   "key": "s_3578ec3aba",
-   "name": "🔃量子┃资源 858ms",
+   "key": "s_c3389de107",
+   "name": "🎏百度┃采集 853ms",
    "type": 0,
-   "api": "http://cj.lziapi.com/api.php/provide/vod/",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
    "key": "s_b315a17a61",
-   "name": "🍭非凡┃采集 882ms",
+   "name": "🍭非凡┃采集 925ms",
    "type": 0,
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
@@ -964,10 +991,10 @@
    "filter": 1
   },
   {
-   "key": "s_c3389de107",
-   "name": "🎏百度┃采集 1017ms",
-   "type": 0,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+   "key": "s_1dc3ecbe6d",
+   "name": "🍀┃巨量┃资源 1406ms",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
