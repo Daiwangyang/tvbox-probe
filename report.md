@@ -1,4 +1,4 @@
-# 探测结果 2026-12-21 06:14
+# 探测结果 2026-12-21 16:06
 
 - 待测 315 / 达标 293 / 成品 111（含降级保留）
 
@@ -8,17 +8,12 @@
 
 | 延迟 | 站点 | 接口 |
 | --- | --- | --- |
-| 47ms | 🦊火狐采集 | `https://hhzyapi.com/api.php/provide/vod/` |
-| 69ms | 🎀极速┃采集 | `https://jszyapi.com/api.php/provide/vod/` |
-| 154ms | 🔰金鹰┃影视 | `https://jyzyapi.com/provide/vod/` |
-| 158ms | 🍀┃非凡┃资源 | `https://cf.ddngo.space/ffzy` |
-| 166ms | ikunzyapi.com | `https://ikunzyapi.com/api.php/provide/vod` |
-| 211ms | zuida.xyz | `https://zuida.xyz/api.php/provide/vod/` |
-| 212ms | api.guangsuapi.com | `https://api.guangsuapi.com/api.php/provide/vod/` |
-| 219ms | 影视 • 极速[直连] | `https://jszyapi.com/api.php/provide/vod/?ac=list` |
-| 237ms | 影视 • 电影天堂 | `http://caiji.dyttzyapi.com/api.php/provide/vod` |
-| 260ms | 🐂红牛┃采集 | `https://www.hongniuzy2.com/api.php/provide/vod/` |
-| 299ms | caiji.moduapi.cc | `https://caiji.moduapi.cc/api.php/provide/vod/?ac=list` |
+| 40ms | 🦊火狐采集 | `https://hhzyapi.com/api.php/provide/vod/` |
+| 157ms | 🎀极速┃采集 | `https://jszyapi.com/api.php/provide/vod/` |
+| 191ms | 🔰金鹰┃影视 | `https://jyzyapi.com/provide/vod/` |
+| 274ms | zuida.xyz | `https://zuida.xyz/api.php/provide/vod/` |
+| 289ms | 🍀┃天堂┃资源 | `https://cf.ddngo.space/dytt` |
+| 292ms | caiji.moduapi.cc | `https://caiji.moduapi.cc/api.php/provide/vod/?ac=list` |
 | 300ms | 360 | `csp_SP360` |
 | 300ms | 泥巴(墙) | `csp_Nbys` |
 | 300ms | Alist(SP) | `csp_Alist` |
@@ -68,19 +63,24 @@
 | 300ms | 🍂┃橘子┃影视 | `csp_AppDramaV5` |
 | 300ms | 🍂┃师兄┃影视 | `csp_DaShiXiong` |
 | 300ms | 🍂┃咕噜┃影视 | `csp_Gulu` |
+| 300ms | 🎵┃库库┃音乐 | `csp_KuKuMusic` |
+| 300ms | 💃┃糖豆┃舞蹈 | `csp_AppTd` |
+| 300ms | 片单┃ <Fix夸父AI瓜子看球> | `csp_DouDouGuard` |
+| 300ms | 🗂我的云盘┃配置 | `csp_MyDriveGuard` |
+| 300ms | 👽玩偶哥哥┃4K弹幕 | `csp_WoGGGuard` |
 
 ## 弱可用 / 广告解析
 
-- 79ms suoniapi.com — 禁搜索 `https://suoniapi.com/api.php/provide/vod/`
-- 171ms 🦜索尼┃采集 — 禁搜索 `https://suoniapi.com/api.php/provide/vod`
-- 172ms 🎊索尼┃资源 — 禁搜索 `https://suoniapi.com/api.php/provide/vod/from/snm3u8/`
-- 204ms 🐉┃索尼┃高清 — 禁搜索 `https://suoniapi.com/api.php/provide/vod/?ac=list`
-- 212ms 饭太硬.top — 无 list 字段 `http://饭太硬.top/深色壁纸/api.php`
-- 250ms 🚄快车┃影视 — 无 list 字段 `https://caiji.kczyapi.com/api.php/provide/vod/`
-- 672ms 🥘微吧┃影视 — 无 list 字段 `https://cjhwba.com/api.php/provide/vod/?ac=list`
-- 815ms video.adminqt.cn — 无 list 字段 `https://video.adminqt.cn/api.php/provide/vod/`
-- 1375ms cdn09022024.gitlink.org. — 无 list 字段 `https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp`
-- 3335ms 🛰️飞速┃采集 — 无 list 字段 `https://www.feisuzyapi.com/api.php/provide/vod/?ac=list`
+- 63ms 🚄快车┃影视 — 无 list 字段 `https://caiji.kczyapi.com/api.php/provide/vod/`
+- 215ms suoniapi.com — 禁搜索 `https://suoniapi.com/api.php/provide/vod/`
+- 248ms 饭太硬.top — 无 list 字段 `http://饭太硬.top/深色壁纸/api.php`
+- 262ms 🦜索尼┃采集 — 禁搜索 `https://suoniapi.com/api.php/provide/vod`
+- 299ms 🎊索尼┃资源 — 禁搜索 `https://suoniapi.com/api.php/provide/vod/from/snm3u8/`
+- 354ms 🐉┃索尼┃高清 — 禁搜索 `https://suoniapi.com/api.php/provide/vod/?ac=list`
+- 652ms 🥘微吧┃影视 — 无 list 字段 `https://cjhwba.com/api.php/provide/vod/?ac=list`
+- 1242ms video.adminqt.cn — 无 list 字段 `https://video.adminqt.cn/api.php/provide/vod/`
+- 1449ms cdn09022024.gitlink.org. — 无 list 字段 `https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp`
+- 6574ms 🛰️飞速┃采集 — 无 list 字段 `https://www.feisuzyapi.com/api.php/provide/vod/?ac=list`
 
 ## 不通
 
@@ -93,9 +93,9 @@
 - xzcjz.com `https://xzcjz.com/api.php/provide/vod` — URLError
 - 🎶明星┃MV `https://mv.wogg.link/mv/vod` — HTTPError
 - vip.mosangkeji.com:443 `https://vip.mosangkeji.com:443/api/?key=q7mSY5L8ssbm1J3Eai&url=` — URLError
-- 119.91.123.253:2345 `http://119.91.123.253:2345/Api/yun.php?url=` — URLError
 - xiutan.shiyifacai.com `http://xiutan.shiyifacai.com/zuoan/api.php/app/` — URLError
+- 119.91.123.253:2345 `http://119.91.123.253:2345/Api/yun.php?url=` — URLError
 
 ## 引流源(跳小程序 / 关注公众号,已剔除)
 
-- 关注公众号: `https://xiaomark.com/`
+- 跳小程序: `https://xiaomark.com/`
