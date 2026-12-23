@@ -1,0 +1,366 @@
+{
+ "http://154.219.117.232:9981/jacloudapi.php/provide/vod/": {
+  "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/",
+  "ms": 139,
+  "raw": 139,
+  "hist": [
+   132,
+   142,
+   139
+  ],
+  "total": 65887,
+  "detail_ms": 131,
+  "search_hits": 65887,
+  "fail": 0
+ },
+ "https://api.maoyanapi.top/api.php/provide/vod/": {
+  "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+  "ms": 190,
+  "raw": 180,
+  "hist": [
+   205,
+   190,
+   180
+  ],
+  "total": 34824,
+  "detail_ms": 176,
+  "search_hits": 1,
+  "fail": 0
+ },
+ "http://ffzy5.tv/api.php/provide/vod/": {
+  "api": "http://ffzy5.tv/api.php/provide/vod/",
+  "ms": 295,
+  "raw": 328,
+  "hist": [
+   295,
+   275,
+   328
+  ],
+  "total": 99496,
+  "detail_ms": 338,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://api.ffzyapi.com/api.php/provide/vod/": {
+  "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+  "ms": 522,
+  "raw": 460,
+  "hist": [
+   522,
+   676,
+   460
+  ],
+  "total": 99496,
+  "detail_ms": 507,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://360zyzz.com/api.php/provide/vod/": {
+  "api": "https://360zyzz.com/api.php/provide/vod/",
+  "ms": 709,
+  "raw": 709,
+  "hist": [
+   528,
+   801,
+   709
+  ],
+  "total": 76670,
+  "detail_ms": 1434,
+  "search_hits": 3,
+  "fail": 0
+ },
+ "https://hhzyapi.com/api.php/provide/vod/": {
+  "api": "https://hhzyapi.com/api.php/provide/vod/",
+  "ms": 779,
+  "raw": 842,
+  "hist": [
+   779,
+   500,
+   842
+  ],
+  "total": 119505,
+  "detail_ms": 836,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://360zy.com/api.php/provide/vod/": {
+  "api": "https://360zy.com/api.php/provide/vod/",
+  "ms": 767,
+  "raw": 920,
+  "hist": [
+   711,
+   767,
+   920
+  ],
+  "total": 76756,
+  "detail_ms": 908,
+  "search_hits": 3,
+  "fail": 0
+ },
+ "https://api.juliang.live/api/provide/vod/": {
+  "api": "https://api.juliang.live/api/provide/vod/",
+  "ms": 757,
+  "raw": 757,
+  "hist": [
+   804,
+   753,
+   757
+  ],
+  "total": 359110,
+  "detail_ms": 829,
+  "search_hits": 11,
+  "fail": 0
+ },
+ "https://www.hongniuzy2.com/api.php/provide/vod/": {
+  "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+  "ms": 701,
+  "raw": 701,
+  "hist": [
+   619,
+   781,
+   701
+  ],
+  "total": 119822,
+  "detail_ms": 754,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://api.ukuapi88.com/api.php/provide/vod/": {
+  "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+  "ms": 869,
+  "raw": 869,
+  "hist": [
+   707,
+   959,
+   869
+  ],
+  "total": 61822,
+  "detail_ms": 822,
+  "search_hits": 3,
+  "fail": 0
+ },
+ "https://api.ddapi.cc/api.php/provide/vod/": {
+  "api": "https://api.ddapi.cc/api.php/provide/vod/",
+  "ms": 703,
+  "raw": 788,
+  "hist": [
+   689,
+   703,
+   788
+  ],
+  "total": 48024,
+  "detail_ms": 626,
+  "search_hits": 1,
+  "fail": 0
+ },
+ "https://iqiyizyapi.com/api.php/provide/vod/": {
+  "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+  "ms": 918,
+  "raw": 1419,
+  "hist": [
+   904,
+   918,
+   1419
+  ],
+  "total": 72129,
+  "detail_ms": 2237,
+  "search_hits": 2,
+  "fail": 0
+ },
+ "https://www.mdzyapi.com/api.php/provide/vod/": {
+  "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+  "ms": 885,
+  "raw": 837,
+  "hist": [
+   930,
+   885,
+   837
+  ],
+  "total": 93104,
+  "detail_ms": 842,
+  "search_hits": 3,
+  "fail": 0
+ },
+ "https://caiji.moduapi.cc/api.php/provide/vod/": {
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+  "ms": 940,
+  "raw": 1514,
+  "hist": [
+   802,
+   940,
+   1514
+  ],
+  "total": 93104,
+  "detail_ms": 3759,
+  "search_hits": 3,
+  "fail": 0
+ },
+ "https://api.apibdzy.com/api.php/provide/vod/": {
+  "api": "https://api.apibdzy.com/api.php/provide/vod/",
+  "ms": 816,
+  "raw": 1015,
+  "hist": [
+   777,
+   816,
+   1015
+  ],
+  "total": 50007,
+  "detail_ms": 747,
+  "search_hits": 2,
+  "fail": 0
+ },
+ "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/": {
+  "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+  "ms": 852,
+  "raw": 1210,
+  "hist": [
+   688,
+   852,
+   1210
+  ],
+  "total": 119822,
+  "detail_ms": 1020,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://api.wujinapi.com/api.php/provide/vod/": {
+  "api": "https://api.wujinapi.com/api.php/provide/vod/",
+  "ms": 624,
+  "raw": 624,
+  "hist": [
+   621,
+   727,
+   624
+  ],
+  "total": 126936,
+  "detail_ms": 889,
+  "search_hits": 9,
+  "fail": 0
+ },
+ "https://api.zuidapi.com/api.php/provide/vod/": {
+  "api": "https://api.zuidapi.com/api.php/provide/vod/",
+  "ms": 605,
+  "raw": 605,
+  "hist": [
+   556,
+   653,
+   605
+  ],
+  "total": 126891,
+  "detail_ms": 721,
+  "search_hits": 126893,
+  "fail": 0
+ },
+ "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json/": {
+  "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json/",
+  "ms": 597,
+  "raw": 1177,
+  "hist": [
+   509,
+   597,
+   1177
+  ],
+  "total": 120387,
+  "detail_ms": 949,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "http://jyzyapi.com/provide/vod/from/jinyingm3u8/": {
+  "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+  "ms": 406,
+  "raw": 347,
+  "hist": [
+   406,
+   418,
+   347
+  ],
+  "total": 120388,
+  "detail_ms": 607,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://jinyingzy.com/api.php/provide/vod/": {
+  "api": "https://jinyingzy.com/api.php/provide/vod/",
+  "ms": 875,
+  "raw": 921,
+  "hist": [
+   817,
+   875,
+   921
+  ],
+  "total": 120400,
+  "detail_ms": 896,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://apiyutu.com/api.php/provide/vod/": {
+  "api": "https://apiyutu.com/api.php/provide/vod/",
+  "ms": 792,
+  "raw": 798,
+  "hist": [
+   757,
+   792,
+   798
+  ],
+  "total": 230628,
+  "detail_ms": 771,
+  "search_hits": 5,
+  "fail": 0
+ },
+ "https://www.huyaapi.com/api.php/provide/vod/": {
+  "api": "https://www.huyaapi.com/api.php/provide/vod/",
+  "ms": 611,
+  "raw": 611,
+  "hist": [
+   554,
+   709,
+   611
+  ],
+  "total": 119326,
+  "detail_ms": 1439,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://api.guangsuapi.com/api.php/provide/vod/": {
+  "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+  "ms": 526,
+  "raw": 650,
+  "hist": [
+   526,
+   526,
+   650
+  ],
+  "total": 120415,
+  "detail_ms": 848,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "https://www.huyaapi.com/api.php/provide/vod/at/json/": {
+  "api": "https://www.huyaapi.com/api.php/provide/vod/at/json/",
+  "ms": 712,
+  "raw": 1263,
+  "hist": [
+   712,
+   707,
+   1263
+  ],
+  "total": 119326,
+  "detail_ms": 1328,
+  "search_hits": 8,
+  "fail": 0
+ },
+ "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/": {
+  "api": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+  "ms": 1208,
+  "raw": 3550,
+  "hist": [
+   927,
+   1208,
+   3550
+  ],
+  "total": 120415,
+  "detail_ms": 2712,
+  "search_hits": 8,
+  "fail": 0
+ }
+}

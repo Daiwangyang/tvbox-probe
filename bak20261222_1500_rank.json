@@ -1,0 +1,461 @@
+[
+ {
+  "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/",
+  "name": "🎬建安资源",
+  "ms": 164,
+  "total": 66261,
+  "classes": 21,
+  "search_ms": 6262,
+  "search_hits": 66261,
+  "detail_ms": 1440,
+  "episodes": 4879,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+  "name": "🔰金鹰(12万)·338ms",
+  "ms": 392,
+  "total": 121544,
+  "classes": 44,
+  "search_ms": 347,
+  "search_hits": 8,
+  "detail_ms": 925,
+  "episodes": 36,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.zuidapi.com/api.php/provide/vod/",
+  "name": "📦最大(13万)·779ms",
+  "ms": 702,
+  "total": 127421,
+  "classes": 59,
+  "search_ms": 1637,
+  "search_hits": 127423,
+  "detail_ms": 940,
+  "episodes": 9,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+  "name": "非凡备用",
+  "ms": 708,
+  "total": 99765,
+  "classes": 31,
+  "search_ms": 1319,
+  "search_hits": 8,
+  "detail_ms": 789,
+  "episodes": 62,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://360zyzz.com/api.php/provide/vod/",
+  "name": "🦚360(7.7万)·716ms",
+  "ms": 725,
+  "total": 77517,
+  "classes": 51,
+  "search_ms": 1077,
+  "search_hits": 3,
+  "detail_ms": 859,
+  "episodes": 36,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json/",
+  "name": "🎬金鹰资源",
+  "ms": 735,
+  "total": 121544,
+  "classes": 44,
+  "search_ms": 892,
+  "search_hits": 8,
+  "detail_ms": 2368,
+  "episodes": 36,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+  "name": "🐂红牛(12万)·690ms",
+  "ms": 741,
+  "total": 120968,
+  "classes": 44,
+  "search_ms": 1145,
+  "search_hits": 8,
+  "detail_ms": 2416,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+  "name": "红牛 hnm3u8 线",
+  "ms": 829,
+  "total": 120968,
+  "classes": 44,
+  "search_ms": 1141,
+  "search_hits": 8,
+  "detail_ms": 1952,
+  "episodes": 36,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://www.huyaapi.com/api.php/provide/vod/",
+  "name": "🐯虎牙(12万)·744ms",
+  "ms": 832,
+  "total": 120483,
+  "classes": 44,
+  "search_ms": 1730,
+  "search_hits": 8,
+  "detail_ms": 1105,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://apiyutu.com/api.php/provide/vod/",
+  "name": "🐰玉兔(23万)·991ms",
+  "ms": 842,
+  "total": 232827,
+  "classes": 25,
+  "search_ms": 1020,
+  "search_hits": 5,
+  "detail_ms": 1238,
+  "episodes": 1,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.wujinapi.com/api.php/provide/vod/",
+  "name": "🌊无尽(13万)·832ms",
+  "ms": 857,
+  "total": 127933,
+  "classes": 63,
+  "search_ms": 2599,
+  "search_hits": 127933,
+  "detail_ms": 711,
+  "episodes": 12,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+  "name": "💨光速(12万)·833ms",
+  "ms": 861,
+  "total": 121563,
+  "classes": 44,
+  "search_ms": 1724,
+  "search_hits": 8,
+  "detail_ms": 1347,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://hhzyapi.com/api.php/provide/vod/",
+  "name": "🦊火狐(12万)·846ms",
+  "ms": 866,
+  "total": 120650,
+  "classes": 48,
+  "search_ms": 1132,
+  "search_hits": 8,
+  "detail_ms": 1118,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://360zy.com/api.php/provide/vod/",
+  "name": "360资源",
+  "ms": 906,
+  "total": 77612,
+  "classes": 51,
+  "search_ms": 1103,
+  "search_hits": 3,
+  "detail_ms": 906,
+  "episodes": 36,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.juliang.live/api/provide/vod/",
+  "name": "🐳巨量(36万)·859ms",
+  "ms": 916,
+  "total": 362179,
+  "classes": 72,
+  "search_ms": 1070,
+  "search_hits": 11,
+  "detail_ms": 761,
+  "episodes": 176,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+  "name": "🎬魔都资源",
+  "ms": 937,
+  "total": 93625,
+  "classes": 42,
+  "search_ms": 1324,
+  "search_hits": 3,
+  "detail_ms": 1684,
+  "episodes": 74,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+  "name": "🎬U酷影视",
+  "ms": 940,
+  "total": 62526,
+  "classes": 30,
+  "search_ms": 1024,
+  "search_hits": 3,
+  "detail_ms": 1311,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://www.huyaapi.com/api.php/provide/vod/at/json/",
+  "name": "🎬虎牙资源",
+  "ms": 984,
+  "total": 120483,
+  "classes": 44,
+  "search_ms": 2273,
+  "search_hits": 8,
+  "detail_ms": 1903,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+  "name": "🏙魔都(9.4万)·1108ms",
+  "ms": 1049,
+  "total": 93625,
+  "classes": 42,
+  "search_ms": 1182,
+  "search_hits": 3,
+  "detail_ms": 2122,
+  "episodes": 74,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.ddapi.cc/api.php/provide/vod/",
+  "name": "滴滴资源",
+  "ms": 1081,
+  "total": 48525,
+  "classes": 28,
+  "search_ms": 1505,
+  "search_hits": 1,
+  "detail_ms": 946,
+  "episodes": 1,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://api.apibdzy.com/api.php/provide/vod/",
+  "name": "🎏百度云(5万)·1058ms",
+  "ms": 1122,
+  "total": 50199,
+  "classes": 54,
+  "search_ms": 2205,
+  "search_hits": 2,
+  "detail_ms": 1209,
+  "episodes": 25,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "https://jinyingzy.com/api.php/provide/vod/",
+  "name": "🎬金鹰点播",
+  "ms": 1178,
+  "total": 121546,
+  "classes": 44,
+  "search_ms": 1199,
+  "search_hits": 8,
+  "detail_ms": 1199,
+  "episodes": 72,
+  "play_kind": "解析",
+  "ok": true
+ },
+ {
+  "api": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+  "name": "光速 m3u8 线",
+  "ms": 1518,
+  "total": 121563,
+  "classes": 44,
+  "search_ms": 1567,
+  "search_hits": 8,
+  "detail_ms": 2685,
+  "episodes": 36,
+  "play_kind": "m3u8",
+  "ok": true
+ },
+ {
+  "api": "http://ffzy5.tv/api.php/provide/vod/",
+  "name": "非凡资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+  "name": "电影天堂",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/",
+  "name": "电影天堂https",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://cj.lziapi.com/api.php/provide/vod/",
+  "name": "量子资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://jszyapi.com/api.php/provide/vod/",
+  "name": "极速资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://subocaiji.com/api.php/provide/vod/",
+  "name": "速播资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://bfzyapi.com/api.php/provide/vod/",
+  "name": "暴风资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://suoniapi.com/api.php/provide/vod/",
+  "name": "🐉┃索尼┃高清",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+  "name": "🎊索尼┃资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/",
+  "name": "量子 lzm3u8 线",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+  "name": "🎬猫眼资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+  "name": "樱花资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+  "name": "🎬新浪资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://xsd.sdzyapi.com/api.php/provide/vod/",
+  "name": "🎬闪电资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+  "name": "🎬茅台资源",
+  "ms": -1,
+  "ok": false
+ },
+ {
+  "api": "https://api.wujinapi.me/api.php/provide/vod/",
+  "name": "无尽资源",
+  "ms": 704,
+  "total": 127933,
+  "classes": 63,
+  "search_ms": -1,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "https://p2100.net/api.php/provide/vod/",
+  "name": "飘零资源",
+  "ms": 719,
+  "total": 0,
+  "classes": 0,
+  "search_ms": 889,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "https://aosikazy.com/api.php/provide/vod/",
+  "name": "奥斯卡资源",
+  "ms": 771,
+  "total": 223392,
+  "classes": 28,
+  "search_ms": 667,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "http://sdzyapi.com/api.php/provide/vod/from/sdm3u8/",
+  "name": "闪电资源",
+  "ms": 772,
+  "total": 127222,
+  "classes": 59,
+  "search_ms": 510,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "https://tyyszy.com/api.php/provide/vod/",
+  "name": "天涯资源",
+  "ms": 1022,
+  "total": 78568,
+  "classes": 39,
+  "search_ms": 988,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+  "name": "🎬-爱奇艺-",
+  "ms": 1118,
+  "total": 72689,
+  "classes": 43,
+  "search_ms": -1,
+  "search_hits": 0,
+  "ok": false
+ },
+ {
+  "api": "https://cj.yayazy.net/api.php/provide/vod/",
+  "name": "🎬鸭鸭资源",
+  "ms": 1183,
+  "total": 125499,
+  "classes": 59,
+  "search_ms": 1250,
+  "search_hits": 0,
+  "ok": false
+ }
+]

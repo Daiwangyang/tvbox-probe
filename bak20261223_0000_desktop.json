@@ -1,0 +1,149 @@
+{
+ "sites": [
+  {
+   "key": "s_d8d52255b1",
+   "name": "🔰金鹰(12万)·495ms",
+   "type": 1,
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_05b7f2c7da",
+   "name": "🦚360(7.8万)·725ms",
+   "type": 1,
+   "api": "https://360zyzz.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_1dc3ecbe6d",
+   "name": "🐳巨量(36万)·857ms",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_139e356f82",
+   "name": "🐯虎牙(12万)·1035ms",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_1b411b52e2",
+   "name": "🌊无尽(13万)·1041ms",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filter": 1
+  },
+  {
+   "key": "s_c3389de107",
+   "name": "🎏百度云(5万)·1085ms",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_d604732aab",
+   "name": "💨光速(12万)·1094ms",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_3b3caedfe6",
+   "name": "🐰玉兔(23万)·1131ms",
+   "type": 1,
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_b6d1253152",
+   "name": "🦊火狐(12万)·1277ms",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_297afcf867",
+   "name": "📦最大(13万)·1336ms",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filter": 1
+  },
+  {
+   "key": "s_459dfdcfb4",
+   "name": "🏙魔都(9.4万)·1518ms",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_c7c02a0452",
+   "name": "🐂红牛(12万)·1864ms",
+   "type": 1,
+   "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_wsyzy",
+   "name": "🈚无损云(12.8万)·2150ms",
+   "type": 1,
+   "api": "https://cf.ddngo.space/wsy",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "s_77dpwqy",
+   "name": "🔥弹幕仓·4067ms",
+   "type": 1,
+   "api": "https://cf.ddngo.space/77",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  }
+ ],
+ "parses": [],
+ "flags": [],
+ "lives": [
+  {
+   "name": "🏀CCTV5·IPv4直连(NBA)",
+   "type": 0,
+   "url": "https://cf.ddngo.space/cctv.m3u"
+  },
+  {
+   "name": "🫘抖音直播(实时热门)",
+   "type": 0,
+   "url": "https://cf.ddngo.space/dylive.m3u"
+  },
+  {
+   "name": "🌍国际体育频道(IPTV·464台)",
+   "type": 0,
+   "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+  }
+ ]
+}

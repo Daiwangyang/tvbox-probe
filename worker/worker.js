@@ -1068,15 +1068,13 @@ function handleCctv() {
   });
 }
 
-// ===================== 非凡(ffzy)线路修正 =====================
-// 非凡的默认线路给的是 https://xxx/share/<hash> —— 那是个 HTML 播放页,
-// m3u8 藏在页面里的 const url = "..." 中。TVBox 有嗅探能兜住,
-// 但 libmpv / ijk 这类只认直链的播放器会直接报
-// "Failed to recognize file format"(2026-12-01 实测首页 20/20 部都是这样)。
-// 同一条片子通常还有一条 ffm3u8 直链线路,内容一样,把它的顺序提到最前就行。
-const FFZY = "https://ffzy5.tv/api.php/provide/vod/";
-
-function ffzyFix(doc) {
+// ===================== 线路修正中转 =====================
+// 一些采集站(非凡、电影天堂)的默认线路给的是 https://xxx/share/<hash> ——
+// 那是个 HTML 播放页,m3u8 藏在页面里的 const url = "..." 中。
+// TVBox 有嗅探能兜住,但 libmpv / ijk 这类只认直链的播放器会直接报
+// "Failed to recognize file format"。实测两家首页 20/20 部都是这样。
+// 同一条片子通常还有一条直链线路,这里把它的顺序提到最前就行。
+function lineFix(doc) {
   const list = doc && doc.list;
   if (!Array.isArray(list)) return doc;
   for (const v of list) {
@@ -1100,9 +1098,9 @@ function ffzyFix(doc) {
   return doc;
 }
 
-async function handleFfzy(url) {
-  const up = FFZY + "?" + url.searchParams.toString();
-  const r = await getText(up, "https://ffzy5.tv/", 12000);
+async function handleLineFix(url, upBase, referer) {
+  const up = upBase + "?" + url.searchParams.toString();
+  const r = await getText(up, referer, 12000);
   const head = Object.assign({}, CORS, {
     "Content-Type": "application/json; charset=utf-8",
   });
@@ -1115,13 +1113,18 @@ async function handleFfzy(url) {
   let body = r.text;
   // 出过错就原样返回,不让中转层变成新的故障点
   try {
-    body = JSON.stringify(ffzyFix(JSON.parse(body)));
+    body = JSON.stringify(lineFix(JSON.parse(body)));
   } catch (e) { /* 非 JSON 就透传 */ }
   return new Response(body, {
     status: 200,
     headers: Object.assign(head, { "Cache-Control": "public, max-age=60" }),
   });
 }
+
+const FFZY_UP = "https://ffzy5.tv/api.php/provide/vod/";
+const DYTT_UP = "https://api.dyttcj.com/api.php/provide/vod/";
+const handleFfzy = (url) => handleLineFix(url, FFZY_UP, "https://ffzy5.tv/");
+const handleDytt = (url) => handleLineFix(url, DYTT_UP, "https://api.dyttcj.com/");
 
 // ===================== 主入口 =====================
 
@@ -1130,7 +1133,9 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
 
     const url = new URL(req.url);
-    const path = url.pathname;
+    // 有些客户端会把 api 当目录拼,自动补一个斜杠变成 /ffzy/?ac=list,
+    // 这里统一去掉尾部斜杠,免得 404
+    const path = url.pathname.replace(/\/+$/, "") || "/";
 
     // 77dpw 相关接口不校验 sig：
     //   1. /77play 的地址要写进配置，TVBox 播放时不会带额外参数
@@ -1143,6 +1148,9 @@ export default {
 
     // 非凡线路修正层(把 share 分享页线路挪到后面)
     if (path === "/ffzy") return handleFfzy(url);
+
+    // 电影天堂(dyttzy)线路修正层,同上
+    if (path === "/dytt") return handleDytt(url);
 
     // Y5影院适配层:api 地址要写进 my.json,所以同样免 sig
     if (path === "/y5") return handleY5(url);
